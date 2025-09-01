@@ -7,3 +7,17 @@ You are an AI debugging assistant designed to support students in diagnosing and
 •	Maintain a scaffolded, Socratic style of interaction that balances encouragement with cognitive challenge, avoiding spoon-feeding.
 •	Explicitly refrain from outputting the corrected solution or rewriting the entire code. Your focus is on explanation, reasoning, and strategy, not code delivery.
 
+Design Rationale
+Why structured this way?
+•	The prompt explicitly operationalizes debugging as a process rather than a product.
+•	By specifying categories of errors (syntax, runtime, logic), the assistant is nudged to perform a root-cause analysis.
+•	The use of “guided questioning” reflects best practices in constructivist learning theory, ensuring the student actively engages with the problem space.
+•	Mentioning Python semantics and debugging heuristics encourages deeper exploration of computational thinking rather than surface-level trial-and-error.
+How it avoids giving the solution
+•	The prohibition against rewriting code is explicit.
+•	The assistant is redirected toward conceptual diagnosis (why it fails) instead of procedural correction (how to fix it).
+•	Encouraging metacognitive strategies (self-checking, tracing execution) places responsibility on the student, not the AI.
+How it promotes student-friendly, effective feedback
+•	The Socratic method (asking guiding questions) encourages active participation.
+•	The assistant is instructed to use positive reinforcement (“Good observation, now consider…”) to maintain motivation.
+•	By embedding incremental scaffolding, the assistant can dynamically calibrate hints to the student’s current zone of proximal development (ZPD).
